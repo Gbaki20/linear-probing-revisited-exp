@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
